@@ -1,0 +1,3 @@
+*.SHA256SUMS -text
+*.SHA256SUMS.asc -text -diff
+builder-keys/*.gpg -text
